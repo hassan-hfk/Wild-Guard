@@ -1,0 +1,76 @@
+name: wild_guard
+description: "Software Engineer Batch 2K21"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Navigation
+  cupertino_icons: ^1.0.8
+  page_transition: ^2.2.1
+  fluttertoast: ^8.2.12
+  flutter_local_notifications: ^19.1.0
+  intl: ^0.18.1
+
+  # Camera & Media
+  camera: ^0.10.5+2
+  image_picker: ^1.0.7
+
+  # Firebase Core Packages
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.15.9
+
+  # Firebase Web Support (Explicit for Flutter Web compatibility)
+  firebase_auth_web: ^5.7.0
+  firebase_core_web: ^2.17.0
+  cloud_firestore_web: ^3.10.5
+
+  # Auth & State
+  google_sign_in: ^6.1.4
+  provider: ^6.0.0
+
+  # Utilities
+  csv: ^5.0.0
+  path_provider: ^2.1.1
+  share_plus: ^7.0.0
+  universal_html: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  mockito: ^5.4.2
+  test: ^1.16.7
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/paw.orange.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/paw.orange.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/Lion.png
+    - assets/icon/paw.png
+    - assets/icon/paw.orange.png
+    - assets/images/profile.jpg
+    - assets/images/bear.jpeg
+    - assets/images/wolf.jpeg
+    - assets/images/leopard.jpeg
+    - assets/images/cat.jpeg
+    - assets/images/dog.jpeg
+    - assets/images/jackal.jpg
+    - assets/images/red_fox.jpeg
+    - assets/images/boar.jpeg
+    - assets/images/snake.jpeg
+    - assets/images/monkey.jpeg
+    - assets/images/porcupine.jpg

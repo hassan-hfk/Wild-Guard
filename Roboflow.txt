@@ -1,0 +1,17 @@
+!pip install roboflow
+
+from roboflow import Roboflow
+rf = Roboflow(api_key="EEmU9JVHu5kAnG2VnD2H")
+project = rf.workspace("myprojects-9nogh").project("fox_snake_monkey_porcupine")
+version = project.version(1)
+dataset = version.download("yolov8")
+                
+
+!pip install roboflow
+
+from roboflow import Roboflow
+rf = Roboflow(api_key="IYngGw399YkBS97uU2rV")
+project = rf.workspace("hvssvn-kazby").project("updated-dcsvv")
+version = project.version(2)
+dataset = version.download("yolov8")
+                

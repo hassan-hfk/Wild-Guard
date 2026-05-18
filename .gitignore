@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Firebase credentials — NEVER commit these
+firebase_credentials.json
+*firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+
+# Trained model weights (large files)
+*.h5
+*.keras
+*.pt
+*.pth
+*.tflite
+*.npy
+models/
+
+# Audio / video data
+audio/
+processed_wav_files/
+*.wav
+*.mp4
+*.avi
+
+# Flutter
+flutter-app/build/
+flutter-app/.dart_tool/
+flutter-app/.flutter-plugins
+flutter-app/.flutter-plugins-dependencies
+flutter-app/pubspec.lock
+flutter-app/.packages
+flutter-app/android/.gradle/
+flutter-app/android/local.properties
+flutter-app/android/key.properties
+flutter-app/ios/Pods/
+flutter-app/ios/.symlinks/
+flutter-app/windows/flutter/generated_plugins.cmake
+flutter-app/windows/flutter/generated_plugin_registrant.cc
+flutter-app/linux/flutter/generated_plugins.cmake
+
+# YOLO results
+yolo_results/
+
+# Zip dumps
+*.zip
+*.rar
+
+# WhatsApp exports
+WhatsApp*/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
