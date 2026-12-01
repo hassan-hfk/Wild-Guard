@@ -2,6 +2,15 @@
 
 A full-stack wildlife and intrusion detection system built for pond/farm safety. Combines real-time **visual detection** (YOLO on Raspberry Pi camera), **audio classification** (YAMNet), **Firebase backend**, and a **Flutter mobile app** for remote alerts and control.
 
+<p align="center">
+  <img src="docs/screenshots/home.jpg" width="260" alt="WildGuard home screen"/>
+  &nbsp;
+  <img src="docs/screenshots/alert.jpg" width="260" alt="Wildlife alert pushed to the phone"/>
+  &nbsp;
+  <img src="docs/screenshots/animal-profiles.jpg" width="260" alt="Animal profiles with safety precautions"/>
+  <br/><i>Flutter app: home, a live wildlife alert from the Pi, and animal safety profiles</i>
+</p>
+
 ---
 
 ## System Architecture
@@ -36,12 +45,25 @@ Training pipeline for the animal sound classification model:
 - Trains a lightweight Dense classifier on top
 - Exports `.keras` model + label encoder for deployment on RPi
 
-### 3. Flutter App (`flutter-app/`)
+### 3. Flutter App (`flutter-app/`, web build in `flutter-app-web/`)
 Cross-platform mobile/web app (Android, iOS, Web):
 - Firebase Auth (email/password + Google Sign-In)
 - Real-time detection alerts via Firebase Cloud Messaging
 - Detection history from Firestore
 - Remote trigger control (camera / voice mode)
+
+---
+
+## Repository Layout
+
+| Folder | What is in it |
+|--------|---------------|
+| `rpi-backend/` | Edge service for the Raspberry Pi 5: camera + microphone detection, Firebase sync |
+| `audio-classifier/` | YAMNet embedding extraction, classifier training and live test scripts |
+| `flutter-app/` | Mobile app (Android / iOS) |
+| `flutter-app-web/` | Web build of the app |
+| `scripts/` | Dataset download helper |
+| `docs/screenshots/` | App screenshots |
 
 ---
 
@@ -65,6 +87,13 @@ export CLASSIFIER_PATH=models/final_animal_classifier.keras
 export ENCODER_PATH=models/label_encoder_classes.npy
 
 python main.py
+```
+
+### Detector Training Data
+
+```bash
+export ROBOFLOW_API_KEY=your_key
+python scripts/download_datasets.py
 ```
 
 ### Audio Classifier Training

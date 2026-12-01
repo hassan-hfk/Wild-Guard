@@ -1,0 +1,11 @@
+numpy
+tensorflow
+tensorflow-hub
+librosa
+sounddevice
+opencv-python
+firebase-admin
+scikit-learn
+ultralytics
+picamera2
+RPi.GPIO

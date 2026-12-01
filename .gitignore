@@ -62,3 +62,7 @@ desktop.ini
 # IDE
 .vscode/
 .idea/
+
+# secrets
+firebase_credentials.json
+*.env
